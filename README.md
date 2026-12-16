@@ -1,2 +1,1 @@
-# projectwms2
-uji coba
+# WMS_Halal_Logic_Project
